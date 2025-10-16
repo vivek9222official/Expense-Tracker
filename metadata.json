@@ -1,0 +1,5 @@
+{
+  "name": "Smart Expense Tracker",
+  "description": "An intelligent web application that allows users to upload their bank statement (CSV or Excel) and automatically analyzes, categorizes, and visualizes their income and expenses using AI.",
+  "requestFramePermissions": []
+}
